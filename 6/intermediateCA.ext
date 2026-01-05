@@ -1,0 +1,4 @@
+# intermediateCA.ext - Intermediate CA extension configuration
+
+[ v3_ca ]
+basicConstraints = CA:TRUE
